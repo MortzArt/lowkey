@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "dev.mortzart.lowkey",
+  "name": "Lowkey",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A discreet pelvic floor trainer for your desk",
+  "author": "MortzArt"
+}

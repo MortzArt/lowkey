@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "remind": {
+      "type": "boolean",
+      "label": "Nudges",
+      "description": "Three gentle nudges a day, until you've done three rounds.",
+      "default": true
+    },
+    "remind_1": { "type": "time", "label": "First nudge", "default": "10:00" },
+    "remind_2": { "type": "time", "label": "Second nudge", "default": "13:30" },
+    "remind_3": { "type": "time", "label": "Third nudge", "default": "16:30" },
+    "sound": {
+      "type": "boolean",
+      "label": "Pacing knocks",
+      "description": "A soft knock to lift, a lighter tick to let go.",
+      "default": true
+    },
+    "tick": {
+      "type": "boolean",
+      "label": "Tick every second",
+      "default": false
+    }
+  }
+}
