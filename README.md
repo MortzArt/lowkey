@@ -4,12 +4,16 @@
 
 Pelvic floor (Kegel) exercises, paced quietly on your desk. A glowing orb rises and holds while the bar says HOLD, lets go for REST, and a row of bars goes dark second by second, so you never count. The display only ever says HOLD, REST and QUICK.
 
-<img src="screenshots/front-1@8x.png" width="576" alt="Lowkey, the front display">
-<img src="screenshots/front-2@8x.png" width="576" alt="Lowkey, the front display">
-<img src="screenshots/front-3@8x.png" width="576" alt="Lowkey, the front display">
-<img src="screenshots/front-5@8x.png" width="576" alt="Lowkey, the front display">
-<img src="screenshots/back-1@8x.png" width="480" alt="Lowkey, the back display">
-<img src="screenshots/back-2@8x.png" width="480" alt="Lowkey, the back display">
+<img src="screenshots/front-1@8x.png" width="576" alt="Lowkey on a BUSY Bar: HOLD, a bar goes dark each second">
+<img src="screenshots/front-2@8x.png" width="576" alt="Lowkey on a BUSY Bar: REST">
+<img src="screenshots/front-3@8x.png" width="576" alt="Lowkey on a BUSY Bar: QUICK lifts">
+<img src="screenshots/front-4@8x.png" width="576" alt="Lowkey on a BUSY Bar: done, 1 of 3 today">
+<img src="screenshots/front-5@8x.png" width="576" alt="Lowkey on a BUSY Bar: ready, level 4">
+<img src="screenshots/back-1@4x.png" width="480" alt="Lowkey on a BUSY Bar, the back display: lift and hold, rep 3 of 10">
+<img src="screenshots/back-2@4x.png" width="480" alt="Lowkey on a BUSY Bar, the back display: let go fully, rep 4 of 10">
+<img src="screenshots/back-3@4x.png" width="480" alt="Lowkey on a BUSY Bar, the back display: quick lift 2 of 10">
+<img src="screenshots/back-4@4x.png" width="480" alt="Lowkey on a BUSY Bar, the back display: nice one">
+<img src="screenshots/back-5@4x.png" width="480" alt="Lowkey on a BUSY Bar, the back display: level 4: 10 x 10 s, the next nudge">
 
 ## How to use
 
